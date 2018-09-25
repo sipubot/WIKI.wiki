@@ -1,1 +1,0 @@
-### **[Sipu](/sipubot/WIKI/wiki)**
